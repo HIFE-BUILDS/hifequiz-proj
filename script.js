@@ -14312,6 +14312,11 @@ window.HIFE_QUESTION_BANK.push(
 
         state.currentIndex = index;
         renderQuestion();
+
+        window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
     }
 
     function updateQuizProgress() {
